@@ -1,54 +1,55 @@
 <h1 align="center">Hi 👋, I'm Vaishnav A</h1>
-<h3 align="center">Software Engineer | Flutter & React.js Developer | Building fast, scalable web & mobile apps</h3>
+<h3 align="center">Full Stack + AI/ML Engineer | React, Flutter, Python | ViT, YOLO, RAG, LangChain</h3>
 
 <p align="center">
   <a href="https://vaishnavjayaprakash-portfolio.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/vaishnav-a-dev" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:vaishnavjayaprakash28@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:vaishnavpvtt@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 ---
 
 ### 🚀 About Me
 
-- 🔭 Software Engineer @ **Trycode Innovations**, shipping features for **1,000+ active users**
-- 🏗️ Freelance full-stack developer building **WayToFresh** — a delivery platform (Flutter + Django REST) as sole developer
-- 🌱 Self-taught in Python, Django, and ML fundamentals alongside my day job
-- 🎓 MCA (APJ Abdul Kalam Technical University) & BSc Computer Science (Calicut University)
-- 📈 2.7+ years of experience across the full stack — React.js & Flutter on the front end, REST APIs & Firebase underneath
-- 💼 **Open to Software Engineer / Front-End / Mobile roles** — including relocation to **Dubai, UAE**
-- 📫 Reach me at **vaishnavjayaprakash28@gmail.com**
+- 🔭 Software Engineer @ **Trycode Innovations**, shipping web, mobile, and AI apps used by **1,000+ people**
+- 🏗️ Freelance Software Engineer building **WayToFresh** — a full-stack delivery platform (Flutter + Django REST) as sole developer
+- 🧠 Building **AI/ML & GenAI** systems (**ViT, YOLO, MediaPipe, RAG, LangChain, ChromaDB**) alongside **React.js, Flutter, Python**
+- 🎓 MCA (APJ Abdul Kalam Technical University) & BSc Computer Science (University of Calicut)
+- 📈 **3+ years** of experience taking features from model to API to UI
+- 💼 **Open to Software Engineer / Full Stack / AI/ML Engineer roles** — including relocation to **Dubai, UAE**
+- 📫 Reach me at **vaishnavpvtt@gmail.com**
 
 ---
 
 ### 🏆 Recent Impact
 
-- ⚡ Cut front-end load time by **35%** and new-feature build time by **~20%** via code-splitting, lazy loading, and a shared component library
-- 🔌 Built **10+ Firebase-integrated REST APIs** supporting 1,000+ active users with near-zero downtime
-- 🐛 Helped cut production bugs by **~25%** through code review and unit testing
-- 🤖 Built a Python/scikit-learn recommendation prototype, evaluated by senior engineers
-- 🔄 Automated data-sync workflows at a previous internship, cutting manual entry by **~30%**
+- 🫁 Built & trained a **Vision Transformer (ViT)** for multi-class chest X-ray classification (pneumonia, TB, COVID-19) with a Flask/MySQL backend and ESP32 wearable telemetry (**PulmoGuard AI**)
+- 🤖 Built a **RAG Document & HR Policy Chatbot** (LangChain, ChromaDB, Hugging Face `all-MiniLM-L6-v2`, Groq, Streamlit) with query rewriting, no-hallucination guardrail, and a 20-question evaluation suite
+- ⚡ Cut front-end load time by **35%** and new-feature build time by **~20%**; shipped **15+ production features** in React.js and Flutter
+- 🔌 Built **10+ REST APIs** with Firebase supporting **1,000+ active users** with near-zero downtime
+- 🐛 Cut production bugs by **~25%** through code reviews and unit testing; built a Python/scikit-learn recommendation proof of concept
+- 🔄 Integrated REST APIs with Firebase at **The Nexus Technologies**, cutting manual data entry by **~30%**
 
 ---
 
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,apple,react,js,redux,html,css,django,python,firebase,postman,git,github,figma,arduino&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,python,django,flask,react,flutter,firebase,mysql,git,github&theme=dark" />
 </p>
 
 ---
 
 ### 💼 Experience
 
-**Trycode Innovations** — *Software Engineer* · Sep 2024 – Present
-> Shipped 15+ production features across React.js/Flutter apps in 2-week Agile sprints with a 5–6 engineer cross-functional team.
-
 **WayToFresh** — *Freelance Software Engineer (Sole Developer)* · Mar 2026 – Present
-> Full-stack delivery platform: Flutter customer app, Flutter delivery-partner app, Django REST admin dashboard. Real-time order tracking via WebSockets, live rider tracking with Google Maps API, FCM push notifications, OTP auth, and role-based admin controls.
+> Full-stack delivery platform: Flutter customer app, Flutter delivery-partner app, Django REST admin dashboard; WebSockets order tracking, Google Maps live rider tracking, FCM push notifications, OTP auth, catalog, cart & checkout, order assignment, and role-based admin.
 
-**The Nexus Technologies** — *Software Engineer Intern* · Mar 2024 – Sep 2024
-> Built 2+ responsive web apps in React.js, integrated REST APIs with Firebase, and supported 2 product launches with a ~15% reduction in post-release issues.
+**Trycode Innovations** — *Software Engineer* · Sep 2024 – Present
+> Built PulmoGuard AI (ViT + Flask/MySQL + ESP32), computer vision prototypes (ResNet, EfficientNet, YOLO, MediaPipe), and shipped 15+ production features in React.js and Flutter in 2-week Agile/Scrum sprints.
+
+**The Nexus Technologies** — *Software Engineer Intern* · Sep 2023 – Sep 2024
+> Built 2+ responsive web apps in React.js and JavaScript, integrated REST APIs with Firebase, and supported 2 launches with a ~15% reduction in post-release issues.
 
 ---
 
